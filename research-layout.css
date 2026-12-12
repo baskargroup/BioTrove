@@ -1,0 +1,21 @@
+/* Apply the research portfolio scale to the original project page components. */
+@media screen {
+  .hero .container, .section .container, .footer .container { min-width: 0; max-width: 58rem; width: 100%; margin-inline: auto; }
+  .hero .hero-body, .hero.is-medium .hero-body, .hero.is-small .hero-body, .section, .footer { padding: 1.6rem 1.25rem; }
+  .content > p, .caption, .description, .teaser .subtitle { max-width: 74ch; margin-inline: auto; }
+  .publication-authors.is-size-5 { font: 400 .9375rem/1.75 var(--research-sans) !important; }
+  .publication-authors a { color: var(--research-link) !important; }
+  .publication-links .resource { white-space: normal; }
+  .hero.is-light { background: white; color: var(--research-ink); }
+  .hero .figure-preview { display: block; width: fit-content; max-width: 100%; margin: .65rem auto; }
+  .hero .figure-preview img { display: block; width: auto; height: auto; max-width: 100%; max-height: min(21rem,45vh); }
+  html[data-research-site] .hero .subtitle, .caption, .description { font: 400 .9375rem/1.55 var(--research-sans); color: var(--research-muted); }
+  html[data-research-site] .title { font-family: var(--research-display); }
+  .section pre { max-width: 100%; overflow-x: auto; }
+  summary { cursor: pointer; color: var(--research-link); font-weight: 600; padding: .65rem 0; }
+}
+@media (max-width: 768px) {
+  .columns:has(.video-column) { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); padding: 0 !important; margin-inline: auto; }
+  .hero .container { overflow-wrap: anywhere; }
+}
+.project-details { max-width: 60.5rem; margin-inline: auto; padding-inline: 1.25rem; }

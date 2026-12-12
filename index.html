@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html>
+<html lang="en" data-research-site="paper-biotrove">
 <head>
   <meta charset="utf-8">
   <!-- Meta tags for social media banners, these should be filled in appropriatly as they are your "business card" -->
@@ -43,8 +43,11 @@
   <script src="static/js/bulma-carousel.min.js"></script>
   <script src="static/js/bulma-slider.min.js"></script>
   <script src="static/js/index.js"></script>
+  <link rel="stylesheet" href="https://chihhsuan-yang.github.io/assets/research-theme.css">
+  <link rel="stylesheet" href="research-layout.css">
 </head>
 <body>
+<main>
 
 
   <!-- <section class="hero">
@@ -96,7 +99,7 @@
                          <!-- Arxiv PDF link -->
                       <!-- <span class="link-block">
                         <a href="https://arxiv.org/pdf/<ARXIV PAPER ID>.pdf" target="_blank"
-                        class="external-link button is-normal is-rounded is-dark">
+                        class="external-link button is-normal is-rounded is-dark resource">
                         <span class="icon">
                           <i class="fas fa-file-pdf"></i>
                         </span>
@@ -107,7 +110,7 @@
                     <!-- Supplementary PDF link -->
                     <!-- <span class="link-block">
                       <a href="static/pdfs/supplementary_material.pdf" target="_blank"
-                      class="external-link button is-normal is-rounded is-dark">
+                      class="external-link button is-normal is-rounded is-dark resource">
                       <span class="icon">
                         <i class="fas fa-file-pdf"></i>
                       </span>
@@ -118,7 +121,7 @@
                   <!-- Github link -->
                   <!-- <span class="link-block">
                     <a href="https://github.com/BaskarGroup/Arbor-Clip-data-team.git" target="_blank"
-                    class="external-link button is-normal is-rounded is-dark">
+                    class="external-link button is-normal is-rounded is-dark resource">
                     <span class="icon">
                       <i class="fab fa-github"></i>
                     </span>
@@ -129,7 +132,7 @@
                 <!-- ArXiv abstract Link -->
                 <!-- <span class="link-block">
                   <a href="https://arxiv.org/abs/<ARXIV PAPER ID>" target="_blank"
-                  class="external-link button is-normal is-rounded is-dark">
+                  class="external-link button is-normal is-rounded is-dark resource">
                   <span class="icon">
                     <i class="ai ai-arxiv"></i>
                   </span>
@@ -207,7 +210,7 @@
           <div class="publication-links">
             <!-- Arxiv PDF link -->
             <span class="link-block">
-              <a href="https://proceedings.neurips.cc/paper_files/paper/2024/file/b92854f80ba4feefb973959b259dbc2c-Paper-Datasets_and_Benchmarks_Track.pdf" target="_blank" class="external-link button is-normal is-rounded is-dark">
+              <a href="https://proceedings.neurips.cc/paper_files/paper/2024/file/b92854f80ba4feefb973959b259dbc2c-Paper-Datasets_and_Benchmarks_Track.pdf" target="_blank" class="external-link button is-normal is-rounded is-dark resource">
                 <span class="icon">
                   <i class="fas fa-file-pdf"></i>
                 </span>
@@ -216,7 +219,7 @@
             </span>
             <!-- Supplementary PDF link -->
             <!-- <span class="link-block">
-              <a href="static/pdfs/supplementary_material.pdf" target="_blank" class="external-link button is-normal is-rounded is-dark">
+              <a href="static/pdfs/supplementary_material.pdf" target="_blank" class="external-link button is-normal is-rounded is-dark resource">
                 <span class="icon">
                   <i class="fas fa-file-pdf"></i>
                 </span>
@@ -225,7 +228,7 @@
             </span> -->
             <!-- Github link -->
             <span class="link-block">
-              <a href="https://github.com/baskargroup/BioTrove" target="_blank" class="external-link button is-normal is-rounded is-dark">
+              <a href="https://github.com/baskargroup/BioTrove" target="_blank" class="external-link button is-normal is-rounded is-dark resource">
                 <span class="icon">
                   <i class="fab fa-github"></i>
                 </span>
@@ -234,7 +237,7 @@
             </span>
             <!-- Hugging Face link -->
             <span class="link-block">
-              <a href="https://huggingface.co/datasets/BGLab/BioTrove" target="_blank" class="external-link button is-normal is-rounded is-dark">
+              <a href="https://huggingface.co/datasets/BGLab/BioTrove" target="_blank" class="external-link button is-normal is-rounded is-dark resource">
                 <span class="icon">
                   &#129303;
                 </span>
@@ -242,7 +245,7 @@
               </a>
             </span>
             <span class="link-block">
-              <a href="https://huggingface.co/BGLab/BioTrove-CLIP" target="_blank" class="external-link button is-normal is-rounded is-dark">
+              <a href="https://huggingface.co/BGLab/BioTrove-CLIP" target="_blank" class="external-link button is-normal is-rounded is-dark resource">
                 <span class="icon">
                   &#129303;
                 </span>
@@ -250,7 +253,7 @@
               </a>
             </span>
             <span class="link-block">
-              <a href="https://huggingface.co/spaces/BGLab/BioTrove-CLIP-Demo" target="_blank" class="external-link button is-normal is-rounded is-dark">
+              <a href="https://huggingface.co/spaces/BGLab/BioTrove-CLIP-Demo" target="_blank" class="external-link button is-normal is-rounded is-dark resource">
                 <span class="icon">
                   &#129303;
                 </span>
@@ -259,7 +262,7 @@
             </span>
             <!-- ArXiv abstract Link -->
             <span class="link-block">
-              <a href="https://arxiv.org/abs/2406.17720" target="_blank" class="external-link button is-normal is-rounded is-dark">
+              <a href="https://arxiv.org/abs/2406.17720" target="_blank" class="external-link button is-normal is-rounded is-dark resource">
                 <span class="icon">
                   <i class="ai ai-arxiv"></i>
                 </span>
@@ -282,7 +285,7 @@
 <section class="hero teaser">
   <div class="container is-max-desktop">
     <div class="hero-body">
-      <img src="static/images/Biotrove_top_7_phylum.png" alt="ArborCLIP">
+      <a class="figure-preview" href="static/images/Biotrove_top_7_phylum.png"><img src="static/images/Biotrove_top_7_phylum.png" alt="Species and images in the seven most frequent phyla"></a>
       <h2 class="subtitle has-text-centered">
         <b>Top Seven Phyla in the BioTrove Dataset.</b> This figure displays the seven most
         frequently occurring phyla within BioTrove, which is curated to include data exclusively from the
@@ -370,7 +373,7 @@
           
           <!-- First Image -->
           <div class="publication-image" id="image-container-1">
-            <img src="static/images/category_distribution.png" alt="Category Distribution" style="cursor: pointer; width: 80%; height: auto;">
+            <a class="figure-preview" href="static/images/category_distribution.png"><img src="static/images/category_distribution.png" alt="Category Distribution"></a>
           </div>
           <p class="description">
             <b\>Distribution of the BioTrove dataset.</b> (a) Size of the top seven Phyla in the
@@ -378,9 +381,10 @@
             species in entire BioTrove dataset.
           </p>
           
+          <details><summary>Taxonomic distribution and dataset comparisons</summary>
           <!-- Second Image -->
           <div class="publication-image" id="image-container-2">
-            <img src="static/images/Treemap_BioTrove_cut.png" alt="Sample Image 2" style="cursor: pointer; width: 80%; height: auto;">
+            <a class="figure-preview" href="static/images/Treemap_BioTrove_cut.png"><img src="static/images/Treemap_BioTrove_cut.png" alt="Taxonomic distribution of BioTrove images"></a>
           </div>
           <p class="description">
             <b\>Treemap diagram of the BioTrove dataset</b>, starting from Kingdom. The
@@ -390,11 +394,12 @@
           
           <!-- Third Image -->
           <div class="publication-image" id="image-container-3">
-            <img src="static/images/comparison.png" alt="Sample Image 3" style="cursor: pointer; width: 80%; height: auto;">
+            <a class="figure-preview" href="static/images/comparison.png"><img src="static/images/comparison.png" alt="Comparison with other biodiversity datasets"></a>
           </div>
           <p class="description">
             Comparison of BioTrove dataset with existing biodiversity datasets.
           </p>
+          </details>
         </div>
       </div>
     </div>
@@ -406,7 +411,7 @@
 <section class="hero is-medium" style="margin-bottom: 1rem;">
   <div class="hero-body" style="padding-bottom: 1rem;">
     <div class="container">
-      <h1 class="title is-3">Dataset Benchmarks</h1>
+      <h2 class="title is-3">Dataset Benchmarks</h2>
       <div class="content">
         <p>
         <b>BioTrove </b> consists of several benchmark datasets - <b>BioTrove-Train(40M)</b> and <b>New Benchmarks</b>. The main BioTrove is ~162M in sample size.
@@ -416,11 +421,12 @@
   </div>
 </section>
 
+<details class="project-details"><summary>Training data, benchmark splits and preparation</summary>
 <!-- BioTroveTrain Subsection -->
 <section class="hero is-small" style="margin-bottom: 1rem;">
   <div class="hero-body" style="padding-bottom: 1rem;">
     <div class="container">
-      <h2 class="title is-4">BioTrove-Train</h3>
+      <h2 class="title is-4">BioTrove-Train</h2>
       <div class="content">
         <p>
         <b>BioTrove-Train</b> is a curated subset comprising approximately 40M samples and 33K species from the seven - <i>Aves</i>, <i>Arachnida</i>, <i>Insecta</i>, <i>Plantae</i>, <i>Fungi</i>, <i>Mollusca</i>, and <i>Reptilia</i> categories (iNaturalist prior to January 27, 2024).
@@ -429,7 +435,7 @@
         </p>
       </div>
       <div class="image-container" style="text-align: center;">
-        <img src="static/images/arboretum40m.png" alt="lifestages" style="width: 80%; height: auto;">
+        <a class="figure-preview" href="static/images/arboretum40m.png"><img src="static/images/arboretum40m.png" alt="BioTrove training data and taxonomic diversity"></a>
         <p class="caption has-text-centered">
           Training data sources used in BioTrove-Train and Diversity in Different Taxonomy Levels. We integrate taxonomic labels into the images.
         </p>
@@ -442,14 +448,14 @@
 <section class="hero is-small" style="margin-bottom: 1rem;">
   <div class="hero-body" style="padding-bottom: 1rem;">
     <div class="container">
-      <h2 class="title is-4">New Benchmark</h3>
+      <h2 class="title is-4">New Benchmark</h2>
       <div class="content">
         <p>
           From <b>BioTrove</b>, we created three new benchmark datasets for fine-grained image classification. They are- <b>BioTrove-Balanced</b>, <b>BioTrove-Unseen</b> and <b>BioTrove-LifeStages</b>.
         </p>
       </div>
       <div class="image-container" style="text-align: center;">
-        <img src="static/images/lifestages.png" alt="lifestages" style="width: 80%; height: auto;">
+        <a class="figure-preview" href="static/images/lifestages.png"><img src="static/images/lifestages.png" alt="lifestages"></a>
         <p class="caption has-text-centered">
           (a) Example images from BioTrove-Unseen. (b) BioTrove-LIFE-STAGES with 20 class labels: four life stages 
             (egg, larva, pupa, and adult) for five distinct insect species
@@ -471,7 +477,7 @@
         </p>
       </div>
       <div class="image-container" style="text-align: center;">
-        <img src="static/images/dataprep.png" alt="datprep" style="width: 80%; height: auto;">
+        <a class="figure-preview" href="static/images/dataprep.png"><img src="static/images/dataprep.png" alt="BioTrove data preparation workflow"></a>
       </div>
     </div>
   </div>
@@ -483,6 +489,8 @@
   }
 </style>
 <!-- end of dataprep -->
+
+</details>
 
 <!-- ArborCLIP model -->
 <section class="hero is-small">
@@ -502,7 +510,7 @@
       </div>
       <!-- Static Image with Caption -->
       <div class="image-container" style="text-align: center;">
-        <img src="static/images/bioTroveCLIPresults.png" alt="ArborCLIP Model" style="width: 80%; height: auto; max-height: 400px;">
+        <a class="figure-preview" href="static/images/bioTroveCLIPresults.png"><img src="static/images/bioTroveCLIPresults.png" alt="Zero-shot classification results by checkpoint"></a>
         <p class="caption has-text-centered"><b>BioTrove-CLIP</b> performances well on various benchmarks. The top three rows
           are pre-trained checkpoints: OpenAI-B refers to OpenAI's <code>ViT-B-16</code> model, BioCLIP-B
           refers to the BioCLIP <code>ViT-B-16</code> model, and MetaCLIP-L refers to the MetaCLIP-cc <code>ViTL-14</code> model. 
@@ -521,7 +529,7 @@
 <section class="hero is-medium" style="margin-bottom: 1rem;">
   <div class="hero-body" style="padding-bottom: 1rem;">
     <div class="container">
-      <h1 class="title is-4">Model Weights</h1>
+      <h2 class="title is-4">Model Weights</h2>
       <div class="content">
         <p>
         The <b>BioTrove-CLIP</b> models were developed for the benefit of the AI community as an open-source product. 
@@ -538,7 +546,7 @@
 <section class="hero is-medium" style="margin-bottom: 1rem;">
   <div class="hero-body" style="padding-bottom: 1rem;">
     <div class="container">
-      <h1 class="title is-4">Acknowledgements</h1>
+      <h2 class="title is-4">Acknowledgements</h2>
       <div class="content">
         <p>
           This work was supported by the AI Research Institutes program supported by the <b>NSF</b> and <b>USDA-NIFA</b> under 
@@ -562,6 +570,7 @@
           <div class="rows is-centered ">
               <div class="row is-full-width has-text-centered">
                   <h2 class="title is-3"><span class="dvima">Team</span></h2>
+                  <details><summary>Team profiles</summary>
                   <div class="columns" style="max-width: 95%; padding-left: 10%;">
                       <div class="column has-text-centered video-column">
                           <a href="https://www.linkedin.com/in/chih-hsuan-yang-isu/" target="_blank" style="border-bottom: none;">
@@ -673,6 +682,7 @@
                       </div>
                   </div>
 
+                  </details>
               </div>
           </div>
 
@@ -682,10 +692,18 @@
 <!--End Team -->
 
 
+<section class="section" id="related" aria-labelledby="related-title">
+  <div class="container is-max-widescreen content">
+    <h2 class="title" id="related-title">Related work</h2>
+    <p>Which starting model should you use for species recognition? <a href="https://imageomics.github.io/bioclip/">BioCLIP</a> learned from images paired with taxonomic labels. BioTrove compares this biology-specific checkpoint with general-purpose CLIP checkpoints and evaluates each after training on BioTrove images.</p>
+  </div>
+</section>
+
 <!--BibTex citation -->
 <section class="section" id="BibTeX">
   <div class="container is-max-widescreen content">
-      <h2 class="title">BibTeX</h2>
+      <h2 class="title">Citation</h2>
+      <details><summary>BibTeX</summary>
       <pre><code>
         @inproceedings{yang2024biotrovedataset,
           title={BioTrove: A Large Curated Image Dataset Enabling AI for Biodiversity}, 
@@ -694,6 +712,7 @@
           year={2024},
           primaryClass={cs.CV},
           url={https://openreview.net/forum?id=DFDCtGQs7S#discussion}</code></pre>
+      </details>
   </div>
 </section>
 <!--End -->
@@ -712,12 +731,16 @@
 <!--End BibTex citation -->
 
 
+</main>
   <footer class="footer">
   <div class="container">
     <div class="columns is-centered">
       <div class="column is-8">
         <div class="content">
 
+          <p>
+            <a href="https://chihhsuan-yang.github.io/">Bella Yang’s research homepage</a>
+          </p>
           <p>
             This page was built using the <a href="https://github.com/eliahuhorwitz/Academic-project-page-template" target="_blank">Academic Project Page Template</a> which was adopted from the <a href="https://nerfies.github.io" target="_blank">Nerfies</a> project page.
             You are free to borrow the of this website, we just ask that you link back to this page in the footer. <br> This website is licensed under a <a rel="license"  href="http://creativecommons.org/licenses/by-sa/4.0/" target="_blank">Creative
